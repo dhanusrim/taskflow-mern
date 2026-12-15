@@ -12,10 +12,9 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// API routes
 app.use("/api/tasks", taskRoutes);
 
-// Test route
+
 app.get("/", (req, res) => {
   res.json({
     success: true,

@@ -1,7 +1,7 @@
 
 import Task from "../models/Task.js";
 
-// Get all tasks
+
 export const getTasks = async (req, res) => {
   try {
     const tasks = await Task.find().sort({ createdAt: -1 });
@@ -11,7 +11,7 @@ export const getTasks = async (req, res) => {
   }
 };
 
-// Create a task
+
 export const createTask = async (req, res) => {
   try {
     const { title, description, status } = req.body;
@@ -32,7 +32,6 @@ export const createTask = async (req, res) => {
   }
 };
 
-// Update a task
 export const updateTask = async (req, res) => {
   try {
     const task = await Task.findByIdAndUpdate(
@@ -51,7 +50,7 @@ export const updateTask = async (req, res) => {
   }
 };
 
-// Delete a task
+
 export const deleteTask = async (req, res) => {
   try {
     const task = await Task.findByIdAndDelete(req.params.id);
