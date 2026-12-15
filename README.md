@@ -1,9 +1,9 @@
-# TaskFlow – MERN Task Management Application
+TaskFlow – MERN Task Management Application
 
-## Project Overview
+Project Overview
 TaskFlow is a task management web application developed using the MERN stack. It helps users create, manage, update and track their daily tasks.
 
-## Features
+Features
 - Create new tasks
 - View all tasks
 - Edit existing tasks
@@ -13,7 +13,7 @@ TaskFlow is a task management web application developed using the MERN stack. It
 - Dashboard statistics
 - Store tasks in MongoDB
 
-## Technologies Used
+ Technologies Used
 - MongoDB
 - Express.js
 - React.js
@@ -21,7 +21,7 @@ TaskFlow is a task management web application developed using the MERN stack. It
 - CSS
 - Vite
 
-## Project Structure
+ Project Structure
 - client – React frontend
 - server – Express backend
 - server/src/models – Database models
@@ -29,22 +29,22 @@ TaskFlow is a task management web application developed using the MERN stack. It
 - server/src/routes – API routes
 - server/src/config – Database connection
 
-## Installation and Setup
+ Installation and Setup
 
-### Backend
+Backend
 ```bash
 cd server
 npm install
 npm run dev
 ```
 
-### Frontend
+# Frontend
 ```bash
 cd client
 npm install
 npm run dev
 ```
-## Environment Variables
+ Environment Variables
 
 Create a `.env` file inside the server folder:
 
@@ -53,7 +53,7 @@ PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/taskflow
 ```
 
-## API Endpoints
+ API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -62,5 +62,6 @@ MONGO_URI=mongodb://127.0.0.1:27017/taskflow
 | PUT | /api/tasks/:id | Update task |
 | DELETE | /api/tasks/:id | Delete task |
 
-## Author
-Your Name
+ Author
+DHANUSRI M 
+
