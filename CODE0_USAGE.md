@@ -29,3 +29,11 @@ Further Code0 activities will be documented here after they are performed and in
   - DELETE successfully removed the test task.
 - **Outcome:** All four CRUD endpoints worked successfully. API integration was independently verified.
 
+## Activity 4 – React Frontend Review and Improvements
+
+- **Tool Used:** Code0
+- **Task:** Asked Code0 to review `client/src/App.jsx` and `App.css` for functionality, usability, accessibility, and possible bugs.
+- **Code0 Assistance:** Identified improvements involving title validation, duplicate submissions, API error messages, edit/delete state, search behavior, loading indicators, accessible labels, keyboard navigation, and responsive layout.
+- **Improvements Implemented:** Updated the React frontend with visible validation and success messages, loading states, improved error handling, search across title, description, and status, form reset after deletion, accessible labels, retry support, and clearer empty states.
+- **Independent Verification:** Manually tested task creation, empty-title validation, description search, editing, deleting while editing, and dashboard statistics.
+- **Outcome:** All tested frontend scenarios worked successfully.
